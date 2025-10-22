@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jacka\\Desktop\\ToK Videor\\Creating and Adding References to Assemblies\\Lesson18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF90D048-9702-46D7-8016-26732CC458DA}|ScrapeClient\\ScrapeClient.csproj|c:\\users\\jacka\\desktop\\tok videor\\creating and adding references to assemblies\\lesson18\\scrapeclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF90D048-9702-46D7-8016-26732CC458DA}|ScrapeClient\\ScrapeClient.csproj|solutionrelative:scrapeclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C42E28B-67D7-4AE5-8ADF-A3DA98497C15}|ScrapeLibrary\\ScrapeLibrary.csproj|c:\\users\\jacka\\desktop\\tok videor\\creating and adding references to assemblies\\lesson18\\scrapelibrary\\scrape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C42E28B-67D7-4AE5-8ADF-A3DA98497C15}|ScrapeLibrary\\ScrapeLibrary.csproj|solutionrelative:scrapelibrary\\scrape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jacka\\Desktop\\ToK Videor\\Creating and Adding References to Assemblies\\Lesson18\\ScrapeClient\\Program.cs",
+              "RelativeDocumentMoniker": "ScrapeClient\\Program.cs",
+              "ToolTip": "C:\\Users\\Jacka\\Desktop\\ToK Videor\\Creating and Adding References to Assemblies\\Lesson18\\ScrapeClient\\Program.cs",
+              "RelativeToolTip": "ScrapeClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T09:15:00.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Scrape.cs",
+              "DocumentMoniker": "C:\\Users\\Jacka\\Desktop\\ToK Videor\\Creating and Adding References to Assemblies\\Lesson18\\ScrapeLibrary\\Scrape.cs",
+              "RelativeDocumentMoniker": "ScrapeLibrary\\Scrape.cs",
+              "ToolTip": "C:\\Users\\Jacka\\Desktop\\ToK Videor\\Creating and Adding References to Assemblies\\Lesson18\\ScrapeLibrary\\Scrape.cs",
+              "RelativeToolTip": "ScrapeLibrary\\Scrape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T09:14:46.545Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

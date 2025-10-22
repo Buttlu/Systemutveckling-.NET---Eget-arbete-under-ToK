@@ -1,0 +1,11 @@
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\bin\Debug\net9.0\ScrapeLibrary.deps.json
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\bin\Debug\net9.0\ScrapeLibrary.dll
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\bin\Debug\net9.0\ScrapeLibrary.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\obj\Debug\net9.0\ScrapeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\obj\Debug\net9.0\ScrapeLibrary.AssemblyInfoInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\obj\Debug\net9.0\ScrapeLibrary.AssemblyInfo.cs
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\obj\Debug\net9.0\ScrapeLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\obj\Debug\net9.0\ScrapeLibrary.dll
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\obj\Debug\net9.0\refint\ScrapeLibrary.dll
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\obj\Debug\net9.0\ScrapeLibrary.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Creating and Adding References to Assemblies\Lesson18\ScrapeLibrary\obj\Debug\net9.0\ref\ScrapeLibrary.dll

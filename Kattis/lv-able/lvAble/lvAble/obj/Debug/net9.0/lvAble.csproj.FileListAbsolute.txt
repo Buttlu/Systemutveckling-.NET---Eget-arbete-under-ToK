@@ -1,0 +1,14 @@
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\bin\Debug\net9.0\lvAble.exe
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\bin\Debug\net9.0\lvAble.deps.json
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\bin\Debug\net9.0\lvAble.runtimeconfig.json
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\bin\Debug\net9.0\lvAble.dll
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\bin\Debug\net9.0\lvAble.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\lvAble.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\lvAble.AssemblyInfoInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\lvAble.AssemblyInfo.cs
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\lvAble.csproj.CoreCompileInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\lvAble.dll
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\refint\lvAble.dll
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\lvAble.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\lvAble.genruntimeconfig.cache
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\lv-able\lvAble\lvAble\obj\Debug\net9.0\ref\lvAble.dll

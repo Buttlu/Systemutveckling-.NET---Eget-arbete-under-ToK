@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jacka\\Desktop\\ToK Videor\\Kattis\\A=B\\AEqualsB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D848911F-1186-40A5-875B-CB7F2E9340AD}|AEqualsB\\AEqualsB.csproj|c:\\users\\jacka\\desktop\\tok videor\\kattis\\a=b\\aequalsb\\aequalsb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D848911F-1186-40A5-875B-CB7F2E9340AD}|AEqualsB\\AEqualsB.csproj|solutionrelative:aequalsb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jacka\\Desktop\\ToK Videor\\Kattis\\A=B\\AEqualsB\\AEqualsB\\Program.cs",
+              "RelativeDocumentMoniker": "AEqualsB\\Program.cs",
+              "ToolTip": "C:\\Users\\Jacka\\Desktop\\ToK Videor\\Kattis\\A=B\\AEqualsB\\AEqualsB\\Program.cs",
+              "RelativeToolTip": "AEqualsB\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:13:21.802Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

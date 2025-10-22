@@ -1,0 +1,14 @@
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\bin\Debug\net9.0\AEqualsB.exe
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\bin\Debug\net9.0\AEqualsB.deps.json
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\bin\Debug\net9.0\AEqualsB.runtimeconfig.json
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\bin\Debug\net9.0\AEqualsB.dll
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\bin\Debug\net9.0\AEqualsB.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\AEqualsB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\AEqualsB.AssemblyInfoInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\AEqualsB.AssemblyInfo.cs
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\AEqualsB.csproj.CoreCompileInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\AEqualsB.dll
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\refint\AEqualsB.dll
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\AEqualsB.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\AEqualsB.genruntimeconfig.cache
+C:\Users\Jacka\Desktop\ToK Videor\Kattis\A=B\AEqualsB\AEqualsB\obj\Debug\net9.0\ref\AEqualsB.dll

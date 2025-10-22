@@ -1,0 +1,14 @@
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\bin\Debug\net9.0\SimpleMethod.exe
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\bin\Debug\net9.0\SimpleMethod.deps.json
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\bin\Debug\net9.0\SimpleMethod.runtimeconfig.json
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\bin\Debug\net9.0\SimpleMethod.dll
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\bin\Debug\net9.0\SimpleMethod.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\SimpleMethod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\SimpleMethod.AssemblyInfoInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\SimpleMethod.AssemblyInfo.cs
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\SimpleMethod.csproj.CoreCompileInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\SimpleMethod.dll
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\refint\SimpleMethod.dll
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\SimpleMethod.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\SimpleMethod.genruntimeconfig.cache
+C:\Users\Jacka\Desktop\ToK Videor\Defining and Calling Methods\SimpleMethod\SimpleMethod\obj\Debug\net9.0\ref\SimpleMethod.dll

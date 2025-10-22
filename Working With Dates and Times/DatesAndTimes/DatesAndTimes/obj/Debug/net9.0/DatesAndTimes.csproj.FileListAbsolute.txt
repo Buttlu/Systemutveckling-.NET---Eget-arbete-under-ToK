@@ -1,0 +1,14 @@
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\bin\Debug\net9.0\DatesAndTimes.exe
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\bin\Debug\net9.0\DatesAndTimes.deps.json
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\bin\Debug\net9.0\DatesAndTimes.runtimeconfig.json
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\bin\Debug\net9.0\DatesAndTimes.dll
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\bin\Debug\net9.0\DatesAndTimes.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\DatesAndTimes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\DatesAndTimes.AssemblyInfoInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\DatesAndTimes.AssemblyInfo.cs
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\DatesAndTimes.csproj.CoreCompileInputs.cache
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\DatesAndTimes.dll
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\refint\DatesAndTimes.dll
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\DatesAndTimes.pdb
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\DatesAndTimes.genruntimeconfig.cache
+C:\Users\Jacka\Desktop\ToK Videor\Working With Dates and Times\DatesAndTimes\DatesAndTimes\obj\Debug\net9.0\ref\DatesAndTimes.dll
